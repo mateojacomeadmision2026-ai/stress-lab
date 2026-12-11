@@ -34,6 +34,10 @@ Los controles de las simulaciones describen escenarios ficticios. Las curvas mue
 
 ## Publicación
 
-Vite genera el sitio estático en `dist/` con la base `/stress-lab/`. El workflow de GitHub Actions prueba y compila cada cambio en `main` antes de desplegarlo. Para activar ese método en una copia del repositorio, selecciona **Settings → Pages → Source → GitHub Actions**.
+Vite genera el sitio estático en `dist/` con la base `/stress-lab/`. El workflow de GitHub Actions prueba y compila cada cambio en `main` antes de actualizar la rama estática `gh-pages` y solicitar su publicación. GitHub Pages usa la raíz de esa rama. En una copia nueva, crea primero la rama de distribución y selecciónala en **Settings → Pages → Deploy from a branch**.
 
-Dirección prevista para este repositorio: https://mateojacomeadmision2026-ai.github.io/stress-lab/
+Aplicación publicada en https://mateojacomeadmision2026-ai.github.io/stress-lab/
+
+## Pruebas de navegador
+
+Después de compilar, ejecuta `npx playwright install --with-deps chromium webkit` y `npm run test:e2e`. Las pruebas recorren las rutas en Chromium de escritorio y WebKit con perfiles de iPhone y iPad. Puedes indicar un Chromium instalado mediante `CHROMIUM_PATH`.
