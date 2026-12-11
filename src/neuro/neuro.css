@@ -1,0 +1,53 @@
+.neuro-page { --atlas-muted:var(--muted,#667189); --atlas-line:var(--line,#d6dce7); --atlas-tint:var(--surface-2,#f2f5fa); --atlas-accent:#4769bf; }
+.neuro-page header {margin:0 0 26px}
+.neuro-page header h1 {margin:0 0 .35em;line-height:1.1;letter-spacing:-.045em;font-size:clamp(2rem,4vw,3.3rem)}
+.neuro-page header p {margin:0;color:var(--atlas-muted);line-height:1.55}
+.neuro-layout {display:grid;grid-template-columns:minmax(0,1.35fr) minmax(230px,.8fr);gap:18px;align-items:start}
+.neuro-layout .panel {min-width:0;padding:0;overflow:hidden}
+.neuro-bar {display:flex;align-items:center;justify-content:space-between;gap:10px;padding:15px 19px}
+.neuro-bar h2 {display:flex;gap:8px;align-items:center;font-size:1rem;margin:0}
+.neuro-segment {display:inline-flex;gap:2px;padding:3px;border-radius:8px;background:var(--atlas-tint)}
+.neuro-segment button,.neuro-phases button,.neuro-controls button,.neuro-choice {color:inherit;font:inherit;cursor:pointer}
+.neuro-segment button {background:transparent;border:0;border-radius:6px;padding:4px 10px;min-height:32px;font-size:.82rem}
+.neuro-segment button[aria-pressed=true],.neuro-phases button[aria-pressed=true]{background:var(--atlas-accent);color:white}
+.neuro-stage {position:relative;height:clamp(300px,30vw,430px);isolation:isolate;overflow:hidden;color:#d6e7f6;background-color:#122638;background-image:linear-gradient(#a7d3ed0d 1px,transparent 1px),linear-gradient(90deg,#a7d3ed0d 1px,transparent 1px),radial-gradient(ellipse at 45% 44%,#29475e,#122638 73%);background-size:30px 30px,30px 30px,auto}
+.neuro-caption {position:absolute;top:14px;left:15px;right:15px;display:flex;justify-content:space-between;align-items:center;gap:12px;z-index:1;pointer-events:none}
+.neuro-caption span,.neuro-stage-note,.neuro-caption small {font-family:'IBM Plex Mono',monospace;font-size:.65rem;letter-spacing:.025em}
+.neuro-caption span {display:inline-flex;align-items:center;gap:7px;padding:5px 8px;background:#142d40df;border:1px solid #58738b;border-radius:5px;color:#e6f6ff}
+.neuro-caption i {width:6px;height:6px;border-radius:50%;background:#8bdeb6}
+.neuro-caption small {color:#c6d9e6;text-align:right}
+.neuro-stage-note {position:absolute;bottom:8px;left:8px;padding:3px 7px;pointer-events:none;background:#142a3cdd;border-radius:4px}
+.neuro-figure {width:100%;height:100%;display:block}
+.neuro-hotspot {cursor:pointer}
+.neuro-hotspot:hover {filter:brightness(1.18)}
+.neuro-controls {display:flex;align-items:center;justify-content:space-between;gap:7px;padding:11px 16px;border-bottom:1px solid var(--atlas-line)}
+.neuro-controls>div {display:flex;align-items:center;gap:3px}
+.neuro-controls button,.neuro-phases button {display:inline-flex;align-items:center;justify-content:center;gap:7px;background:transparent;border:1px solid var(--atlas-line);border-radius:8px;min-height:38px;min-width:38px}
+.neuro-controls button[aria-pressed=true] {border-color:var(--atlas-accent)}
+.neuro-controls .btn {padding:6px 10px;font-size:.85rem}
+.neuro-page button:disabled {opacity:.5;cursor:default}
+.neuro-picker {padding:16px 19px 18px}
+.neuro-picker h3,.neuro-detail h3 {font-size:.86rem;margin:0 0 9px;font-weight:650}
+.neuro-selector,.neuro-phases {display:flex;flex-wrap:wrap;gap:7px}
+.neuro-choice {display:flex;align-items:center;gap:7px;border:1px solid var(--atlas-line);border-radius:8px;padding:7px 10px;min-height:36px;font-size:.80rem;background:transparent}
+.neuro-choice[aria-pressed=true]{border-color:var(--atlas-accent);box-shadow:inset 0 0 0 .5px var(--atlas-accent);background:var(--atlas-tint)}
+.neuro-swatch {display:inline-block;flex-shrink:0;width:8px;height:8px;border-radius:50%;box-shadow:inset 0 0 0 1px #16233233}
+.neuro-layout .neuro-detail {padding:22px}
+.neuro-symbol {width:44px;height:44px;display:grid;place-items:center;color:var(--atlas-accent);background:var(--atlas-tint);border-radius:12px}
+.neuro-detail h2 {margin:14px 0 18px;font-size:1.55rem;letter-spacing:-.035em;line-height:1.15}
+.neuro-fact {border-top:1px solid var(--atlas-line);margin-top:15px;padding-top:15px}
+.neuro-fact p,.neuro-note,.neuro-source p,.neuro-small {font-size:.91rem;color:var(--atlas-muted);line-height:1.55;margin:0}
+.neuro-note {margin-top:16px;border-radius:9px;background:var(--atlas-tint);padding:12px}
+.neuro-phases button {font-size:.79rem;padding:5px 9px}
+.neuro-source {margin:20px 0 0;border:1px solid var(--atlas-line);border-radius:12px;padding:12px 16px}
+.neuro-source summary {cursor:pointer;font-weight:600;font-size:.89rem}
+.neuro-source p {margin-top:9px}
+.neuro-body-stage {height:clamp(392px,43vw,530px)}
+.neuro-body-svg {box-sizing:border-box;padding:20px 0 25px}
+.neuro-small {padding:10px 18px}
+.neuro-loading {height:100%;display:grid;place-items:center}
+.neuro-page button:focus-visible,.neuro-source summary:focus-visible {outline:3px solid #4098db;outline-offset:2px}
+[data-theme=dark] .neuro-page,.dark .neuro-page {--atlas-muted:#bcc7d6;--atlas-line:#354354;--atlas-tint:#263548;--atlas-accent:#4566aa}
+@media(max-width:960px){.neuro-layout {grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.neuro-stage{height:290px}.neuro-body-stage{height:400px}.neuro-controls,.neuro-picker,.neuro-bar,.neuro-layout .neuro-detail{padding:13px}.neuro-caption{left:9px;right:9px;top:8px}.neuro-bar h2{font-size:.9rem}}
+@media(pointer:coarse){.neuro-choice,.neuro-controls button,.neuro-segment button,.neuro-phases button{min-height:44px}.neuro-controls>div button{min-width:44px}}
